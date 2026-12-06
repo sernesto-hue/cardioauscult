@@ -1,0 +1,6 @@
+{
+  "name": "CardioAuscult — Simulateur d'Auscultation Cardiaque",
+  "description": "Logiciel d'entraînement médical à l'auscultation cardiaque : reconnaissance acoustique des souffles pathologiques, localisation anatomique des foyers et phonocardiogramme temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
